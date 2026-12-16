@@ -86,6 +86,18 @@
           "content": []
         },
         {
+          "date": "2026-12-17",
+          "viewCount": 0,
+          "tag": "小工具",
+          "title": "像素特效浏览器",
+          "summary": "pixelfx 244 个像素特效的实时预览：点选、拨动色板与种子、调速、逐帧查看，每一帧都由代码现算出来。",
+          "image": "/images/tool-pixelfx-explorer.webp",
+          "id": "tool-pixelfx-explorer",
+          "href": "/tools/pixelfx-explorer.html",
+          "images": [],
+          "content": []
+        },
+        {
           "date": "2026-06-10",
           "viewCount": 1980,
           "tag": "企业荣誉",
