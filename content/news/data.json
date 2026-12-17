@@ -73,19 +73,6 @@
       "subtitle": "随手可用的查询与计算工具",
       "articles": [
         {
-          "date": "2026-10-28",
-          "viewCount": 0,
-          "tag": "小工具",
-          "title": "随机角色生成器",
-          "summary": "二次元 / 异世界角色设计词库：词库 1071 条、灵格 115 条，一键生成姓名、种族、职业、外观与装备，可批量生成 10 个。",
-          "image": "/images/tool-random-character.webp",
-          "id": "tool-random-character",
-          "href": "/tools/random-character.html",
-          "pinned": true,
-          "images": [],
-          "content": []
-        },
-        {
           "date": "2026-12-17",
           "viewCount": 0,
           "tag": "小工具",
@@ -95,7 +82,8 @@
           "id": "tool-pixelfx-explorer",
           "href": "/tools/pixelfx-explorer.html",
           "images": [],
-          "content": []
+          "content": [],
+          "pinned": true
         },
         {
           "date": "2026-06-10",
